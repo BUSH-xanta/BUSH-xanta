@@ -1,6 +1,6 @@
 <div align="center">
 
-# Alexey Lazarev · Xanta
+# Alexey Lazarev
 
 ### 🛡️ IT Infrastructure · Information Security · Automation
 
