@@ -29,29 +29,47 @@ I'm open to opportunities in IT infrastructure, technical support, information s
 
 ## 🚀 Featured projects
 
-| Project | What it does | Status |
-| --- | --- | --- |
-| [**РЕЙС / REIS**](https://github.com/BUSH-xanta/reis) | Offline-first companion for passenger train attendants: trips, supplies, inventory and reports. [Live app](https://sop.spbso.site/) | 🟢 Active development |
-| [**Nginx Access Log Parser**](https://github.com/BUSH-xanta/nginx-access-log-parser) | Lightweight Python CLI for defensive log analysis and structured reports. | 🟢 Public utility |
-| [**Telegram Task Bot**](https://github.com/BUSH-xanta/telegram-task-bot) | Group task management, deadlines and scheduled summaries; Python, PostgreSQL and Redis. | 🟢 Implemented project |
-| [**ReForge**](https://github.com/BUSH-xanta/ReForge) | Experimental workspace for organizing server infrastructure, with an evolving dashboard and UI concepts. | 🟡 Prototype |
-| [**Site Contact Parser**](https://github.com/BUSH-xanta/site-contact-parser) | Python tool for extracting publicly available business contacts into CSV. | 🟢 Public utility |
+**[РЕЙС / REIS](https://github.com/BUSH-xanta/reis)** · Web application / PWA  
+Offline-first companion for passenger train attendants: trip management, inventory and reports. [Open application](https://sop.spbso.site/)
 
-**More projects:** [Unbo GeoData](https://github.com/BUSH-xanta/unbo-geodata) · [MAX Attachments Downloader](https://github.com/BUSH-xanta/max-chat-attachments-downloader)
+**[Nginx Access Log Parser](https://github.com/BUSH-xanta/nginx-access-log-parser)** · Python / Security  
+Command-line utility for defensive log analysis and structured reporting.
+
+**[Telegram Task Bot](https://github.com/BUSH-xanta/telegram-task-bot)** · Python / PostgreSQL / Redis  
+Task management, deadlines and scheduled group summaries.
+
+**[ReForge](https://github.com/BUSH-xanta/ReForge)** · Infrastructure / Experimental  
+Server inventory workspace with an evolving dashboard and interface concepts.
+
+**[Site Contact Parser](https://github.com/BUSH-xanta/site-contact-parser)** · Python / Automation  
+Extraction of publicly available business contacts into CSV.
+
+[All repositories →](https://github.com/BUSH-xanta?tab=repositories)
 
 ## 🧰 Technologies
 
-<div align="center">
+**Systems & infrastructure**
 
-| Infrastructure | Automation & data | Security & networking |
-| :---: | :---: | :---: |
-| ![Linux](https://img.shields.io/badge/Linux-20232A?style=flat-square&logo=linux&logoColor=FCC624) | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) | ![TCP%2FIP](https://img.shields.io/badge/TCP%2FIP-1F6FEB?style=flat-square) |
-| ![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=flat-square&logo=ubuntu&logoColor=white) | ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white) | ![DNS](https://img.shields.io/badge/DNS-1F6FEB?style=flat-square) |
-| ![Windows Server](https://img.shields.io/badge/Windows_Server-0078D4?style=flat-square) | ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square) | ![TLS](https://img.shields.io/badge/SSL%2FTLS-1F6FEB?style=flat-square) |
-| ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) | ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) | ![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white) |
-| ![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white) | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) | ![OWASP](https://img.shields.io/badge/OWASP-000000?style=flat-square) |
+![Linux](https://img.shields.io/badge/Linux-20232A?style=flat-square&logo=linux&logoColor=FCC624)
+![Windows Server](https://img.shields.io/badge/Windows_Server-0078D4?style=flat-square)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
 
-</div>
+**Automation & data**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
+![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+
+**Networking & security**
+
+![TCP/IP](https://img.shields.io/badge/TCP%2FIP-1F6FEB?style=flat-square)
+![DNS](https://img.shields.io/badge/DNS-1F6FEB?style=flat-square)
+![TLS](https://img.shields.io/badge/TLS-1F6FEB?style=flat-square)
+![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white)
+![OWASP](https://img.shields.io/badge/OWASP-000000?style=flat-square)
 
 ## 📚 Currently learning
 
@@ -59,17 +77,6 @@ I'm open to opportunities in IT infrastructure, technical support, information s
 - Web and API security in authorized lab environments
 - DevOps workflows, testing and reproducible deployments
 - PostgreSQL and application monitoring
-
-## 📈 GitHub
-
-<div align="center">
-
-[![Followers](https://img.shields.io/github/followers/BUSH-xanta?style=flat-square&label=Followers)](https://github.com/BUSH-xanta?tab=followers)
-[![Stars](https://img.shields.io/github/stars/BUSH-xanta?affiliations=OWNER&style=flat-square&label=Stars)](https://github.com/BUSH-xanta?tab=repositories)
-
-[Explore my repositories →](https://github.com/BUSH-xanta?tab=repositories)
-
-</div>
 
 ---
 
@@ -81,8 +88,3 @@ I'm open to opportunities in IT infrastructure, technical support, information s
 
 📬 [Telegram @xantaa](https://t.me/xantaa) · [Email](mailto:alekceu086@gmail.com)
 
-<div align="center">
-
-**Build · Learn · Improve**
-
-</div>
