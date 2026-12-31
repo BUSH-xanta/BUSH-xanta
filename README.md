@@ -1,174 +1,88 @@
-# Alexey Lazarev
+<div align="center">
 
-**Junior Security Engineer** focused on **Web Security**, **Network Security**, and **Infrastructure Security**.
+# Alexey Lazarev · Xanta
 
-![Profile views](https://komarev.com/ghpvc/?username=BUSH-xanta)
-![GitHub followers](https://img.shields.io/github/followers/BUSH-xanta?style=social)
-![GitHub User's stars](https://img.shields.io/github/stars/BUSH-xanta?style=social)
+### 🛡️ IT Infrastructure · Information Security · Automation
 
----
+*Building practical tools for Linux, networks, security analysis and everyday work.*
 
-## About
+[![Telegram](https://img.shields.io/badge/Telegram-@xantaa-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/xantaa)
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:alekceu086@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-BUSH--xanta-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/BUSH-xanta)
 
-Infrastructure-oriented security specialist with hands-on experience in Linux, networking, server environments, and web application analysis.
+[English](#-about-me) · [Русский](#-обо-мне)
 
-- penetration testing
-- API security
-- vulnerability assessment
-- infrastructure security
-- Red Team fundamentals
+</div>
 
 ---
 
-## Focus Areas
+## 👋 About me
 
-- Web Security
-- Network Security
-- API Security
-- Linux & Infrastructure
-- Penetration Testing
-- Red Team Learning Path
+I'm a junior IT infrastructure and information security specialist interested in how systems work, how to make them reliable, and how to protect them.
 
----
+- **Infrastructure:** Linux servers, Windows Server, networking, DNS, Nginx and Docker.
+- **Security:** defensive log analysis, web and API security fundamentals, practical security labs.
+- **Automation:** Python, Bash, PowerShell and Git; turning routine work into reproducible tools.
+- **Hands-on experience:** data centre hardware and troubleshooting, VPS environments and small web projects.
 
-## Tech Stack
+I'm open to opportunities in IT infrastructure, technical support, information security and junior DevOps.
 
-### Security & Pentest
+## 🚀 Featured projects
 
-![Nmap](https://img.shields.io/badge/Nmap-00457C?style=for-the-badge)
-![Burp Suite](https://img.shields.io/badge/Burp%20Suite-FF6633?style=for-the-badge)
-![OWASP ZAP](https://img.shields.io/badge/OWASP%20ZAP-00549E?style=for-the-badge)
-![Nuclei](https://img.shields.io/badge/Nuclei-00BFFF?style=for-the-badge)
-![Kali Linux](https://img.shields.io/badge/Kali%20Linux-557C94?style=for-the-badge)
+| Project | What it does | Status |
+| --- | --- | --- |
+| [**РЕЙС / REIS**](https://github.com/BUSH-xanta/reis) | Offline-first companion for passenger train attendants: trips, supplies, inventory and reports. [Live app](https://sop.spbso.site/) | 🟢 Active development |
+| [**Nginx Access Log Parser**](https://github.com/BUSH-xanta/nginx-access-log-parser) | Lightweight Python CLI for defensive log analysis and structured reports. | 🟢 Public utility |
+| [**Telegram Task Bot**](https://github.com/BUSH-xanta/telegram-task-bot) | Group task management, deadlines and scheduled summaries; Python, PostgreSQL and Redis. | 🟢 Implemented project |
+| [**ReForge**](https://github.com/BUSH-xanta/ReForge) | Experimental workspace for organizing server infrastructure, with an evolving dashboard and UI concepts. | 🟡 Prototype |
+| [**Site Contact Parser**](https://github.com/BUSH-xanta/site-contact-parser) | Python tool for extracting publicly available business contacts into CSV. | 🟢 Public utility |
 
-- Nmap
-- Burp Suite
-- OWASP ZAP
-- Nuclei
-- dirsearch / ffuf
-- Amass / Subfinder
-- Kali Linux
+**More projects:** [Unbo GeoData](https://github.com/BUSH-xanta/unbo-geodata) · [MAX Attachments Downloader](https://github.com/BUSH-xanta/max-chat-attachments-downloader)
 
-### Systems & Networking
+## 🧰 Technologies
 
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge)
-![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge)
-![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge)
+<div align="center">
 
-- Linux / Ubuntu Server
-- Nginx, SSL/TLS, DNS
-- TCP/IP, HTTP/HTTPS, VLAN
-- VPN, VLESS, Xray
-- Docker, Docker Compose
-- PostgreSQL basics
+| Infrastructure | Automation & data | Security & networking |
+| :---: | :---: | :---: |
+| ![Linux](https://img.shields.io/badge/Linux-20232A?style=flat-square&logo=linux&logoColor=FCC624) | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) | ![TCP%2FIP](https://img.shields.io/badge/TCP%2FIP-1F6FEB?style=flat-square) |
+| ![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=flat-square&logo=ubuntu&logoColor=white) | ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white) | ![DNS](https://img.shields.io/badge/DNS-1F6FEB?style=flat-square) |
+| ![Windows Server](https://img.shields.io/badge/Windows_Server-0078D4?style=flat-square) | ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square) | ![TLS](https://img.shields.io/badge/SSL%2FTLS-1F6FEB?style=flat-square) |
+| ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) | ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) | ![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white) |
+| ![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white) | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) | ![OWASP](https://img.shields.io/badge/OWASP-000000?style=flat-square) |
 
-### Programming & Automation
+</div>
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge)
+## 📚 Currently learning
 
-- Python
-- Bash
-- Git / GitHub
-- Log analysis
-- CLI tools
-- CSV / JSON / Markdown
+- Linux administration and network diagnostics
+- Web and API security in authorized lab environments
+- DevOps workflows, testing and reproducible deployments
+- PostgreSQL and application monitoring
+
+## 📈 GitHub
+
+<div align="center">
+
+[![Followers](https://img.shields.io/github/followers/BUSH-xanta?style=flat-square&label=Followers)](https://github.com/BUSH-xanta?tab=followers)
+[![Stars](https://img.shields.io/github/stars/BUSH-xanta?affiliations=OWNER&style=flat-square&label=Stars)](https://github.com/BUSH-xanta?tab=repositories)
+
+[Explore my repositories →](https://github.com/BUSH-xanta?tab=repositories)
+
+</div>
 
 ---
 
-## Projects
+## 🇷🇺 Обо мне
 
-### Nginx Access Log Parser
+Развиваюсь в системном и сетевом администрировании, информационной безопасности и автоматизации. Мне интересно не только изучать технологии, но и применять их в собственных проектах: от утилит для анализа логов до веб-приложений и Telegram-ботов.
 
-Security-oriented Nginx log analysis tool.
+**Рассматриваю работу** в IT-инфраструктуре, технической поддержке, информационной безопасности и Junior DevOps.
 
-- Parses `.log` and `.gz` files
-- Detects suspicious IPs, paths, User-Agents and scan-like patterns
-- Exports reports to JSON, CSV and Markdown
-- Supports live monitoring mode
+📬 [Telegram @xantaa](https://t.me/xantaa) · [Email](mailto:alekceu086@gmail.com)
 
-Repository: https://github.com/BUSH-xanta/nginx-access-log-parser
+<div align="center">
 
----
+**Build · Learn · Improve**
 
-### Site Contact Parser
-
-Tool for extracting public contact data from websites.
-
-- Extracts emails, Russian phone numbers and Telegram contacts
-- Crawls main and contact-like pages
-- Supports HTTPS to HTTP fallback
-- Deduplicates results and exports to CSV
-
-Repository: https://github.com/BUSH-xanta/site-contact-parser
-
----
-
-### AppSec Learning Labs
-
-Hands-on labs for web and API security.
-
-Status: in progress
-
-Planned topics:
-
-- OWASP Top 10
-- IDOR
-- Broken Access Control
-- API authentication flaws
-- Burp Suite testing
-- Vulnerability reports
-
----
-
-## Practical Experience
-
-- Identified a business logic vulnerability in a payment flow of a small business website
-- Performed MITM labs in an isolated virtual environment
-- Worked with server infrastructure and internal technical processes at Selectel
-- Built and maintained small infrastructure projects on Ubuntu Server with Nginx, SSL/TLS and Docker
-
----
-
-## Currently Learning
-
-- Web Pentesting
-- API Security
-- Advanced Linux
-- PostgreSQL
-- Vulnerability Research
-- Red Team fundamentals
-
----
-
-## GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=BUSH-xanta&show_icons=true&theme=github_dark&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=BUSH-xanta&layout=compact&theme=github_dark&hide_border=true)
-
-![GitHub Streak](https://streak-stats.demolab.com?user=BUSH-xanta&theme=github-dark-blue&hide_border=true)
-
----
-
-## Contacts
-
-- Telegram: https://t.me/xantaa
-- Email: alekceu086@gmail.com
-
----
-
-## Goal
-
-Grow as an Information Security specialist focused on penetration testing and Red Team.
-
-Long-term focus:
-
-- adversary emulation
-- infrastructure security assessment
-- vulnerability research
-- practical attack-defense understanding
+</div>
